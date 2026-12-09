@@ -2,7 +2,7 @@
 int main(void){
     int A[5];
 
-    printf("Ingrese número: \n");
+    printf("Ingrese números: \n");
     for(int i=0; i<5; i++)
         scanf("%i", &A[i]);
 
@@ -13,7 +13,9 @@ int main(void){
     }
 
     for(int i=0; i<5; i++)
-        printf("Hola: %i\n", A[i]);
+        printf("\t  %i", A[i]);
 
+    printf("\n");
+    
     return 0;
 }
