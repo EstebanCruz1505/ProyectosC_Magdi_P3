@@ -6,11 +6,14 @@ int main(void){
     for(int i=0; i<5; i++)
         scanf("%i", &A[i]);
 
-    for(int i=0; i<5; i++){
-        A[4-i] = A[i];
-        printf("Hola: %i\n", A[i]);
+    for(int i=0; i<5/2; i++){
+        int a = A[i];
+        A[i] = A[4-i];
+        A[4-i] = a;
     }
+
+    for(int i=0; i<5; i++)
+        printf("Hola: %i\n", A[i]);
 
     return 0;
 }
-//ESTA MAL
